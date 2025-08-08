@@ -1,0 +1,1 @@
+####D:/fbb_ws63-master_copy_cliet/src/middleware/chips/ws63/exception/exception_riscv.s,D:/fbb_ws63-master_copy_cliet/src/middleware/chips/ws63/exception/exception_riscv.c

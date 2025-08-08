@@ -1,0 +1,23 @@
+{
+    "files.associations": {
+        "mqtt_demo.h": "c",
+        "cjson_demo.h": "c",
+        "pwm_demo.h": "c",
+        "sle_speed_client.h": "c",
+        "sle_speed_server.h": "c",
+        "sle_ssap_client.h": "c",
+        "netifapi.h": "c",
+        "sle_connection_manager.h": "c",
+        "sle_ssap_server.h": "c",
+        "stdint.h": "c",
+        "common_def.h": "c",
+        "app_init.h": "c",
+        "systick.h": "c",
+        "soc_osal.h": "c",
+        "los_memory.h": "c",
+        "tcxo.h": "c",
+        "sle_device_discovery.h": "c",
+        "sle_errcode.h": "c",
+        "sle_speed_server_adv.h": "c"
+    }
+}

@@ -1,0 +1,1 @@
+####D:/fbb_ws63-master_copy_cliet/src/middleware/utils/update/common/upg_alloc.c,D:/fbb_ws63-master_copy_cliet/src/middleware/utils/update/common/upg_common.c,D:/fbb_ws63-master_copy_cliet/src/middleware/utils/update/common/upg_verify.c

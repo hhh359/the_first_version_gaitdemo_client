@@ -1,0 +1,1 @@
+####D:/fbb_ws63-master_copy_cliet/src/drivers/chips/ws63/porting/sfc/flash_config/flash_config_info.c

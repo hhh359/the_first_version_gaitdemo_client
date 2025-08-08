@@ -1,0 +1,1 @@
+####D:/fbb_ws63-master_copy_cliet/src/bootloader/provision_ws63/startup/main.c,D:/fbb_ws63-master_copy_cliet/src/bootloader/provision_ws63/startup/riscv_init.S,D:/fbb_ws63-master_copy_cliet/src/bootloader/provision_ws63/../commonboot/src/boot_uart_auth.c,D:/fbb_ws63-master_copy_cliet/src/bootloader/provision_ws63/../commonboot/src/boot_erase.c

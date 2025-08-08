@@ -1,0 +1,8 @@
+src/analyzerJson/memoryDetails.json
+*.log
+*.tmp
+*.exe
+*.out
+*.zip
+__pycache__/
+build/
